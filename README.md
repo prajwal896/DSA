@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/prajwal896/DSA/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/prajwal896/DSA/tree/main/0014-longest-common-prefix/) | Easy |
+| [0066-plus-one](https://github.com/prajwal896/DSA/tree/main/0066-plus-one/) | Easy |
 | [0075-sort-colors](https://github.com/prajwal896/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/prajwal896/DSA/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/prajwal896/DSA/tree/main/0088-merge-sorted-array/) | Easy |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/prajwal896/DSA/tree/main/0007-reverse-integer/) | Medium |
 | [0009-palindrome-number](https://github.com/prajwal896/DSA/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/prajwal896/DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0066-plus-one](https://github.com/prajwal896/DSA/tree/main/0066-plus-one/) | Easy |
 | [0204-count-primes](https://github.com/prajwal896/DSA/tree/main/0204-count-primes/) | Medium |
 | [0412-fizz-buzz](https://github.com/prajwal896/DSA/tree/main/0412-fizz-buzz/) | Easy |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/prajwal896/DSA/tree/main/2535-difference-between-element-sum-and-digit-sum-of-an-array/) | Easy |
