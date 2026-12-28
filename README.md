@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/prajwal896/DSA/tree/main/0088-merge-sorted-array/) | Easy |
 | [0162-find-peak-element](https://github.com/prajwal896/DSA/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/prajwal896/DSA/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
 | [0204-count-primes](https://github.com/prajwal896/DSA/tree/main/0204-count-primes/) | Medium |
 | [0217-contains-duplicate](https://github.com/prajwal896/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0540-single-element-in-a-sorted-array](https://github.com/prajwal896/DSA/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0075-sort-colors](https://github.com/prajwal896/DSA/tree/main/0075-sort-colors/) | Medium |
 | [0088-merge-sorted-array](https://github.com/prajwal896/DSA/tree/main/0088-merge-sorted-array/) | Easy |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/prajwal896/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/prajwal896/DSA/tree/main/0242-valid-anagram/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/prajwal896/DSA/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
@@ -62,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0001-two-sum](https://github.com/prajwal896/DSA/tree/main/0001-two-sum/) | Easy |
 | [0013-roman-to-integer](https://github.com/prajwal896/DSA/tree/main/0013-roman-to-integer/) | Easy |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
 | [0205-isomorphic-strings](https://github.com/prajwal896/DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/prajwal896/DSA/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/prajwal896/DSA/tree/main/0242-valid-anagram/) | Easy |
@@ -153,9 +156,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
 | [0383-ransom-note](https://github.com/prajwal896/DSA/tree/main/0383-ransom-note/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/prajwal896/DSA/tree/main/0014-longest-common-prefix/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/prajwal896/DSA/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
